@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book an appointment online with HappyTeeth. Simple, fast, no waiting rooms. Begin your journey to a cleaner, brighter smile.">
+  <meta property="og:title" content="HappyTeeth | Book Online">
+  <meta property="og:description" content="Book your initial consultation online. No waiting rooms, just modern care.">
+  <title>HappyTeeth | Book Online</title>
+  <link rel="canonical" href="https://happyteeth.com/contact.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦷</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to Content</a>
+
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Main Navigation">
+      <div class="nav-container">
+        <a href="index.html" class="logo">Happy<span>Teeth</span></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">The Doctor</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="btn-pill btn-pill-dark" aria-current="page">Book Online</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="contact-section" style="padding-top:calc(var(--nav-h) + 4rem);">
+      <div class="contact-inner">
+        <!-- Info column -->
+        <div class="contact-info reveal">
+          <span class="section-label">Get in Touch</span>
+          <h1>Reserve Your<br>Spot.</h1>
+          <p>Book your initial consultation online. No waiting rooms, no queues — just modern, thoughtful care at a time that suits you.</p>
+
+          <div class="info-card">
+            <div class="info-icon">📍</div>
+            <div>
+              <div class="info-label">Location</div>
+              <div class="info-value">123 Clinic Lane, Bandra West, Mumbai</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📞</div>
+            <div>
+              <div class="info-label">Phone</div>
+              <div class="info-value"><a href="tel:+910000000000" style="text-decoration:none;">+91 00000 00000</a></div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📧</div>
+            <div>
+              <div class="info-label">Email</div>
+              <div class="info-value"><a href="mailto:hello@happyteeth.com" style="text-decoration:none;">hello@happyteeth.com</a></div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🕐</div>
+            <div>
+              <div class="info-label">Hours</div>
+              <div class="info-value">Mon – Sat &nbsp;|&nbsp; 9:00 am – 7:00 pm</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form column -->
+        <div class="booking-form-wrap reveal reveal-delay-2">
+          <h3>Book an Appointment</h3>
+          <p>Fill out the form and we'll confirm within 2 hours.</p>
+          <form id="bookingForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" required placeholder="Jane" autocomplete="given-name">
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" required placeholder="Doe" autocomplete="family-name">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required placeholder="jane@example.com" autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="service">Service Required</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service…</option>
+                <option value="checkup">General Checkup &amp; Hygiene</option>
+                <option value="whitening">Laser Whitening</option>
+                <option value="aligners">Invisible Aligners</option>
+                <option value="bonding">Cosmetic Bonding</option>
+                <option value="rct">Root Canal Treatment</option>
+                <option value="implants">Dental Implants</option>
+                <option value="consult">Free Consultation</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="date">Preferred Date</label>
+              <input type="date" id="date" name="date" required autocomplete="off">
+            </div>
+            <div class="form-group">
+              <label for="notes">Additional Notes <span style="font-weight:400;color:var(--text-light);">(optional)</span></label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Any concerns or questions for the doctor?"></textarea>
+            </div>
+            <button type="submit" id="submitBtn" class="btn-pill btn-pill-accent btn-lg btn-full">Confirm Booking</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Happy<span>Teeth</span></a>
+        <p>Modern minimalism, authentic care. A dental experience you'll actually look forward to.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">The Doctor</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Book Online</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+          <li><a href="mailto:hello@happyteeth.com">hello@happyteeth.com</a></li>
+          <li><a href="#">Mon–Sat, 9am–7pm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 HappyTeeth Dental Care. All rights reserved.</span>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>
